@@ -1,0 +1,9 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-jISj+LL76v6MTlK/P7f/V8IAFhugY7a1cECtaJaWiAM='; script-src 'sha256-FdOAWCyQYXI65uHveieLExFioz/ZRkyeTmHqLZYJkNY='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nosnippet"><meta name="viewport" content="width=device-width,initial-scale=1"><title>똥시 고객지원</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:32px;line-height:1.8;color:#183d31;background:#f4f8f3}a{color:#31734f}pre{white-space:pre-wrap;font:inherit}button{font:inherit;color:#175346;background:white;border:1px solid currentColor;border-radius:10px;padding:8px 14px;min-height:44px;cursor:pointer}</style><h1>똥시 고객지원</h1><p>운영자 sunfro9 · <button type="button" id="contact" hidden data-contact="Z2dwMTAxMTJAaWNsb3VkLmNvbQ==">문의 주소 보기</button><noscript>ggp10112 골뱅이 icloud 점 com</noscript></p><p>시설 정보 오류는 시설 이름과 수정할 내용을 보내 주세요. 계정 삭제는 앱 프로필에서 요청할 수 있습니다.</p><footer><a href="terms.html">이용약관</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="support.html">운영자 문의</a></footer><script>const button = document.getElementById('contact');
+button.hidden = false;
+button.addEventListener('click', () => {
+  const link = document.createElement('a');
+  link.textContent = atob(button.dataset.contact);
+  link.href = 'mailto:' + link.textContent;
+  button.replaceWith(link);
+  link.focus();
+});</script></html>

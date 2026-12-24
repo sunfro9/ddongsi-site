@@ -1,0 +1,45 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-jISj+LL76v6MTlK/P7f/V8IAFhugY7a1cECtaJaWiAM='; script-src 'sha256-FdOAWCyQYXI65uHveieLExFioz/ZRkyeTmHqLZYJkNY='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nosnippet"><meta name="viewport" content="width=device-width,initial-scale=1"><title>똥시 개인정보처리방침</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:auto;padding:32px;line-height:1.8;color:#183d31;background:#f4f8f3}a{color:#31734f}pre{white-space:pre-wrap;font:inherit}button{font:inherit;color:#175346;background:white;border:1px solid currentColor;border-radius:10px;padding:8px 14px;min-height:44px;cursor:pointer}</style><h1>똥시</h1><pre>시행일: 2026년 12월 24일
+운영·문의: sunfro9 / <button type="button" id="contact" hidden data-contact="Z2dwMTAxMTJAaWNsb3VkLmNvbQ==">문의 주소 보기</button><noscript>ggp10112 골뱅이 icloud 점 com</noscript>
+
+1. 위치와 지도
+앱 사용 중 허용한 위치로 가까운 화장실을 기기에서 계산합니다. 탐색용 위치 이력은 기기에만 저장합니다. 사용자가 화장실을 제보할 때 선택한 시설 좌표는 제보 내용과 함께 서버로 보냅니다. 위치를 허용하지 않아도 지도를 움직이거나 지명을 검색해 검색 지점을 고를 수 있습니다. 사용자가 직접 길 안내를 시작한 동안에만 화면이 꺼져도 남은 거리를 갱신하려고 백그라운드에서 위치를 읽고, 안내 종료·이용 타이머 시작 시 멈춥니다. 이 위치도 서버로 보내지 않습니다. 기기가 제공하는 논리 층은 현재 안내의 참고 정보로만 사용하며 저장하지 않습니다.
+iOS 기본 지도·지명과 근처 장소 검색·주소 변환·도보 경로는 Apple이 처리합니다. 화장실 타임의 ‘핫토픽’을 열면 선택한 나라의 지역 코드로 Google 트렌드 인기 검색어를, 해당 언어와 날짜로 위키백과 공개 목록을 받아 옵니다. 이때 Google과 위키미디어 재단이 접속 IP를 받습니다. 한국 밖에서 화장실을 찾으면 위도·경도를 각각 소수 둘째 자리로 반올림한 검색 중심과 검색 반경을 Overpass 공개 서버(overpass-api.de, maps.mail.ru, overpass.kumi.systems)에 보냅니다. 각 서버가 접속 IP를 받으며, 받은 장소 자료는 기기 메모리에만 잠시 둡니다. 네이버·카카오·Google 등 외부 길찾기를 누르면 선택한 서비스에서 필요한 출발지·목적지 좌표와 시설명을 처리합니다.
+
+2. 기기에 저장하는 내용
+AR 화면을 볼 때만 카메라와 기압계를 사용하며, 위치와 방향은 화면에서 안내를 표시하는 데 사용합니다. AR 영상은 저장하거나 전송하지 않습니다. 도보 경로를 계산할 때 출발지와 목적지 좌표를 Apple 지도에서 처리합니다.
+즐겨찾기, 지도 앱 선택, 프로필 이름·그림, 개인 후기·휴지 상태, 직접 추가한 장소·사진, 다녀온 화장실 기록과 똥 도감(똥 모으기·전국 똥 모으기)은 앱 전용 저장소에 보관하고 서버로 보내지 않습니다. 사진은 사용자가 고른 화장실 사진(외관·입구·내부)만 재인코딩하여 원본의 위치·기기 메타데이터를 복사하지 않습니다. 앱 안 결제·유료 상품은 제공하지 않습니다.
+
+3. 선택 기능: 로그인과 함께 쓰기
+로그인은 선택이며 로그인하지 않아도 화장실 찾기·길 안내·My Rhythm을 모두 쓸 수 있습니다. 로그인하면 계정 확인을 위해 이메일 주소와 로그인 기록, 가입할 때 확인한 약관·개인정보 안내 버전을 똥시 공유 서버(Supabase, 데이터 처리 위탁)에 저장합니다. 이메일 인증번호 메일은 Google Gmail을 통해 보내며, 이때 받는 메일 주소와 메일 내용이 Google에 전달됩니다. 카카오 또는 Apple로 로그인하면 해당 회사가 로그인을 확인하고, 똥시는 계정 식별자와 사용자가 그 회사 화면에서 동의한 항목(이메일 주소, 카카오는 닉네임·프로필 사진 포함)을 받아 계정 확인에 사용합니다. 사용자가 ‘모두에게 제보’나 후기를 보낼 때만 시설 이름·좌표·설명·선택한 사진·별점·후기 글이 서버에 저장되며, 사진 없는 후기는 서버의 자동 검사(욕설·연락처·링크·광고)를 통과하면 바로, 제보와 사진 후기는 운영자 확인 후 다른 사용자에게 공개될 수 있습니다. 휴지·개방 같은 현재 상태를 한 번 눌러 알려 주면 화장실 ID·답·시각이 계정과 함께 저장되며 다른 사용자에게는 계정 없이 보입니다. ‘다음 열차’를 누르면 로그인 확인을 위한 토큰과 역 이름·노선을 똥시 서버로 보내고, 서버가 서울시·국토교통부·한국철도공사 공공 API에 역 이름·노선만 전달합니다. 똥시 데이터베이스에는 누가 조회했는지 남기지 않으며, 접속 기록은 Supabase가 보안과 장애 확인을 위해 일정 기간 보관할 수 있습니다. 신고·사용자 차단 내용은 운영 처리를 위해 저장합니다. 프로필에서 ‘다녀간 화장실에 내 똥시 프로필 남기기’를 직접 켠 경우에만, 직접 다녀온 화장실에 닉네임·똥 그림·다녀간 날짜가 저장되어 다른 사용자에게 보입니다(정확한 GPS 좌표·배변 시각은 저장하지 않으며, 공유한 화장실 ID로 방문 장소를 알 수 있음). 공유를 끄면 새 발자국이 올라가지 않고, 같은 계정으로 기존 발자국의 삭제를 요청합니다. 삭제가 완료되지 않으면 프로필에서 다시 시도할 수 있습니다. 프로필·계정 화면에서 로그아웃하거나 계정을 삭제할 수 있고, 계정 삭제 시 계정과 작성한 제보·후기를 함께 삭제합니다. 사장님이 화장실 개방을 신청하면 상호·사업자등록번호·연락처를 신청 확인과 연락 목적으로만 수집해 똥시 공유 서버에 저장하며 지도에는 보이지 않습니다. 처리 후 제휴 해지 또는 거절일부터 1년간 보관한 뒤 삭제하고, 그 전에도 위 문의 메일로 삭제를 요청할 수 있습니다.
+
+4. 보관과 삭제
+기기 자료는 삭제 전까지 기기에 보관됩니다. 아래 ‘기기에 저장한 자료 지우기’ 또는 앱 제거로 삭제할 수 있습니다. 서버 자료는 계정 삭제 또는 아래 이메일 요청 시 지체 없이 삭제하며, 법률에 따른 보관 의무가 있으면 해당 기간 보관합니다. 사진 선택 후 취소한 임시 사본은 앱 캐시에 남을 수 있으며 앱 제거 시 삭제됩니다.
+
+5. 선택 건강 기록: My Rhythm
+별도 동의 후 식사·기상·배변 시각, 변 상태와 급박감을 앱 전용 파일에 저장합니다. 계정·위치와 결합하거나 서버 전송·광고·AI 학습에 이용하지 않습니다. iOS 완전 파일 보호와 백업 제외를 적용합니다. 최근 개인 기록으로 참고 시간대를 계산하며 임상적으로 검증된 예측이나 진단이 아닙니다. 90일 지난 기록은 이 기능을 이용할 때 정리합니다. ‘나의 리듬’ 설정에서 기록 열람·수정·삭제와 동의 철회를 할 수 있습니다.
+영수증 가져오기는 직접 선택한 문자·붙여넣기·사진을 기기에서만 처리합니다. 금액·카드번호·승인번호·계좌번호와 원본 사진은 저장하지 않고, 정리된 상호·시각·메뉴 후보는 14일·최대 50건 보관합니다.
+알림은 선택이며 기기에서만 예약하고 알림 본문에 건강 기록을 담지 않습니다. 내보내기는 사용자가 요청한 경우에만 공유 시트를 엽니다. 위젯·Dynamic Island의 시간대 요약은 직접 켠 경우에만 표시합니다. 건강 앱 수면 연동은 사용자가 직접 요청할 때 수면 자료만 읽고 기기 기록으로 가져오며, 건강 앱에 데이터를 쓰지 않습니다.
+
+6. 광고
+광고가 활성화된 경우 프로필·시설 상세·도감 하단과 펼친 화장실 목록에 Google AdMob 광고가 표시될 수 있습니다. 광고 표시를 위해 Google이 기기·앱 정보와 대략적인 위치(IP 기반)를 처리할 수 있습니다. 똥시는 앱 추적 투명성(광고 식별자) 동의를 요청하지 않으며 맞춤 광고를 위해 다른 앱 활동을 추적하지 않습니다. 건강 기록·위치 기록은 광고에 사용하지 않습니다. 지도 위, 급똥 결과, My Rhythm, 화장실 추가 화면에는 광고를 넣지 않습니다.
+
+7. 문의와 권리 행사
+열람·정정·삭제·처리 정지 요청과 문의는 위 이메일로 보내 주세요. 문의 메일에는 본인이 작성한 내용과 메일 주소가 전달됩니다. 처리 종료 후 불필요한 문의 정보는 삭제합니다.
+
+8. 서비스 제공자 안내
+Apple: https://www.apple.com/legal/privacy/
+Supabase: https://supabase.com/privacy
+Google(Gmail 인증 메일·AdMob·트렌드): https://policies.google.com/privacy
+위키백과(핫토픽): https://foundation.wikimedia.org/wiki/Policy:Privacy_policy
+OpenStreetMap(해외 화장실): https://osmfoundation.org/wiki/Privacy_Policy
+네이버: https://policy.naver.com/policy/privacy.html
+카카오(로그인·외부 길찾기): https://www.kakao.com/policy/privacy
+</pre><p><a href="support.html">Support</a></p><script>const button = document.getElementById('contact');
+button.hidden = false;
+button.addEventListener('click', () => {
+  const link = document.createElement('a');
+  link.textContent = atob(button.dataset.contact);
+  link.href = 'mailto:' + link.textContent;
+  button.replaceWith(link);
+  link.focus();
+});</script></html>
